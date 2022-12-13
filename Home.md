@@ -1,4 +1,4 @@
-# Enter game name here
+# Blocking Game
 * Chi Ho Lau
 * Apinayan Kanenthirarasa
 
