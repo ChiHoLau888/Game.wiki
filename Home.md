@@ -3,7 +3,7 @@
 * Apinayan Kanenthirarasa
 
 ## Desciption
-In this 2D game, the player's goal is to avoid being hit my projectiles being sent at them until the time runs out. This involves a blocking mechanic where the player needs to press the correct direction keys to black in that direction. 
+In this 2D game, the player's goal is to avoid being hit my projectiles sent at them until the time runs out. This involves a blocking mechanic where the player needs to press the correct direction keys to black in that direction. 
 
 ## User Requirements
 1. The player can press the arrow keys to block in that direction.
