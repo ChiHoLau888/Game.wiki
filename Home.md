@@ -3,15 +3,15 @@
 * Apinayan Kanenthirarasa
 
 ## Desciption
-In this game, the player is trying to block projectiles being sent at them to avoid being hit until time runs out.
+In this 2D game, the player's goal is to avoid being hit my projectiles being sent at them until the time runs out. This involves a blocking mechanic where the player needs to press the correct direction keys to black in that direction. 
 
 ## User Requirements
-1. The user can press the direction keys(up,down,left,right) to block in that direction
-2. Projectiles spawn ,after being telegraphed, that try to hit the player
-3. If the player blocks when the projectile hits them, the projectile disappears and the player gains point
-4. If the player doesn't manage to block the projectile, the player will lose a life and the projectile disappears
-5. If the player loses all their lives, they lose the game and are shown their score
-6. If the player runs out of time, they win the game and are shown their score
+1. The player can press the arrow keys to block in that direction.
+2. Projectiles spawn that try to hit the player.
+3. If the player blocks a projectile about to hit them, the player will gains points and the projectile disappears.
+4. If the player fails to block a projectile, the player will lose a life and the projectile disappears.
+5. If the player loses all their lives, it will be game over and their final score will be shown.
+6. If the time runs out and the player is still alive, they will win the game and their final score will be shown.
 
 ## Proposed Development
 * IDE: Greenfoot
