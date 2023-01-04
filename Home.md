@@ -14,6 +14,6 @@ In this 2D game, the player's goal is to avoid being hit my projectiles sent at 
 6. If the time runs out and the player is still alive, they will win the game and their final score will be shown.
 
 ## Proposed Development
-* IDE: Greenfoot
+* IDE: JavaFX
 * Programming Language: Java
 * Game Engine: Greenfoot
