@@ -14,6 +14,6 @@ In this 2D game, the player's objective is to avoid being hit my projectiles sen
 6. If the time runs out and the player is still alive, they will win the game and their final score will be shown.
 
 ## Proposed Development
-* IDE: NetBeans
+* IDE: Visual Studio Code
 * Programming Language: Java
-* Game Engine: NetBeans
+* Game Engine: JavaFX
