@@ -1,4 +1,4 @@
-# Blocking Game
+# Projectile Blocker
 * Chi Ho Lau
 * Apinayan Kanenthirarasa
 
