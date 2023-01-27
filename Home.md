@@ -5,19 +5,15 @@
 ## Desciption
 In this 2D game, the player's objective is to avoid being hit my projectiles until the time runs out. Projectiles will be sent towards the player from different directions which they will need to block. This will involve pressing the correct direction keys to block in whichever direction the projectile is coming from.
 
-### Main Features
+## Main Features
 * Projectiles will be launched towards the player from the left, right and above.
 * The player will need to block the projectile before it hits them or they will lose a life.
 * The player has 3 lives.
 * There is a 30 second countdown timer.
 
-## User Requirements
-1. The player can press the arrow keys to block in that direction.
-2. Projectiles spawn that try to hit the player.
-3. If the player blocks a projectile about to hit them, the player will gains points and the projectile disappears.
-4. If the player fails to block a projectile, the player will lose a life and the projectile disappears.
-5. If the player loses all their lives, it will be game over and their final score will be shown.
-6. If the time runs out and the player is still alive, they will win the game and their final score will be shown.
+## Win and Lose
+> Win
+To win the game
 
 ## Proposed Development
 * IDE: Visual Studio Code
