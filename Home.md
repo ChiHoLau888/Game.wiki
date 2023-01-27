@@ -53,6 +53,19 @@ Here are the digital hand-drawn graphics used in the game:
 ### Background
 ![image](https://user-images.githubusercontent.com/114746785/214984412-a4eee7cf-ad30-457c-a2a8-3540923b0ad8.png)
 
+## Classes
+Here are some of the classes in the game and what their purpose is:
+
+* **Main Menu** – Creates a menu that allows you to open the game or close the game.​
+* **Player** – Contains the information of the player (lives, hitbox) and determines if the player is blocking and their direction​.
+* **Game** – Creates the stage where the game will be played and all major functions for gameplay (collision checking, projectile creation, etc.)​.
+* **Projectile** – Contains information on the projectile (speed, hitbox, direction)​.
+* **End Screen** – Creates a menu at the end of the screen that can send you back to the main menu and tells you if you won or lost.​
+
+## Development
+* During development we had a problem when inserting the different graphic assets into the game. The images would become distorted. We solved this problem by rescaling the game assets and changing the hitboxes of the objects to fit the aspect ratio of the images.​
+
+* Initially, when projectiles would collide with the player, the projectiles would not disappear immediately (it still lingered for some ticks), causing the player to lose all their lives. This was solved by altering the while loop this was happening in to remove the projectiles immediately. ​
 ## Testing Screenshots
 Here are screenshots from testing the game:
 
@@ -71,11 +84,18 @@ Here are screenshots from testing the game:
 ### Return Button
 ![image](https://user-images.githubusercontent.com/114746785/214987722-e966f027-d637-4a72-b4ba-00c915e56a57.png)
 
-## Classes
-Here are some of the classes in the game and what their purpose is:
+## Evaluation
+What went well:​
+* Functioning game​
+* Successfully integrated the game graphics​
 
-* **Main Menu** – Creates a menu that allows you to open the game or close the game.​
-* **Player** – Contains the information of the player (lives, hitbox) and determines if the player is blocking and their direction​.
-* **Game** – Creates the stage where the game will be played and all major functions for gameplay (collision checking, projectile creation, etc.)​.
-* **Projectile** – Contains information on the projectile (speed, hitbox, direction)​.
-* *End Screen* – Creates a menu at the end of the screen that can send you back to the main menu and tells you if you won or lost.​
+Lessons learned:​
+* Working as a team to come up with a game concept and creating the game​
+
+​Improvements:​
+* Sound effects can be added to the game​
+* Visual cue/animations to signify that the player was blocking can be added​
+
+​
+
+
