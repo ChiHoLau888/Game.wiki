@@ -3,8 +3,13 @@
 * Apinayan Kanenthirarasa
 
 ## Desciption
+In this 2D game, the player's objective is to avoid being hit my projectiles until the time runs out. Projectiles will be sent towards the player from different directions which they will need to block. This will involve pressing the correct direction keys to block in whichever direction the projectile is coming from.
 
-
+### Main Features
+* Projectiles will be launched towards the player from the left, right and above.
+* The player will need to block the projectile before it hits them or they will lose a life.
+* The player has 3 lives.
+* There is a 30 second countdown timer.
 
 ## User Requirements
 1. The player can press the arrow keys to block in that direction.
