@@ -18,6 +18,11 @@ In this 2D game, the player's objective is to avoid being hit my projectiles sen
 * Programming Language: Java
 * Game Engine: JavaFX
 
+## Concept
+Here is a concept sketch of the game as well as the game graphics concept:
+![image](https://user-images.githubusercontent.com/114746785/214985782-154b2f70-2dcf-4d8e-9282-5f17ab1e6e24.png)
+![image](https://user-images.githubusercontent.com/114746785/214985813-f0d74609-a624-435c-a803-7905299b3017.png)
+
 ## Game Assets
 Here are the digital hand-drawn graphics used in the game:
 
