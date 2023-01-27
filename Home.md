@@ -22,10 +22,11 @@ In this 2D game, the player's objective is to avoid being hit my projectiles sen
 Here are the digital hand-drawn graphics used in the game:
 
 ### Background
-![image](https://user-images.githubusercontent.com/114746785/214983042-8f981fb2-a9b1-4283-a830-5a78a8e721b3.png)
+![image](https://user-images.githubusercontent.com/114746785/214984412-a4eee7cf-ad30-457c-a2a8-3540923b0ad8.png)
 
 ### Player
-![image](https://github.com/ChiHoLau888/Game/blob/main/Images/Player.png)
+![image](https://user-images.githubusercontent.com/114746785/214984435-6381f83b-c76c-434e-903a-c67e0f6ec35a.png)
+
 
 
 
