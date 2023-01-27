@@ -74,8 +74,8 @@ Here are screenshots from testing the game:
 ## Classes
 Here are some of the classes in the game and what their purpose is:
 
-Main Menu – Creates a menu that allows you to open the game or close the game.​
-Player – Contains the information of the player (lives, hitbox) and determines if the player is blocking and their direction​.
-Game – Creates the stage where the game will be played and all major functions for gameplay (collision checking, projectile creation, etc.)​
-Projectile – Contains information on the projectile (speed, hitbox, direction)​.
-End Screen – Creates a menu at the end of the screen that can send you back to the main menu and tells you if you won or lost.​
+* **Main Menu** – Creates a menu that allows you to open the game or close the game.​
+* **Player** – Contains the information of the player (lives, hitbox) and determines if the player is blocking and their direction​.
+* **Game** – Creates the stage where the game will be played and all major functions for gameplay (collision checking, projectile creation, etc.)​.
+* **Projectile** – Contains information on the projectile (speed, hitbox, direction)​.
+* *End Screen* – Creates a menu at the end of the screen that can send you back to the main menu and tells you if you won or lost.​
