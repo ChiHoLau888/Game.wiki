@@ -3,7 +3,8 @@
 * Apinayan Kanenthirarasa
 
 ## Desciption
-In this 2D game, the player's objective is to avoid being hit my projectiles sent at them until the time runs out. This involves a blocking mechanic where the player needs to press the correct direction keys to block in that direction. 
+
+
 
 ## User Requirements
 1. The player can press the arrow keys to block in that direction.
@@ -51,6 +52,21 @@ Here are the digital hand-drawn graphics used in the game:
 ### Background
 ![image](https://user-images.githubusercontent.com/114746785/214984412-a4eee7cf-ad30-457c-a2a8-3540923b0ad8.png)
 
+## Testing Screenshots
+Here are screenshots from testing the game:
 
+### Main Menu
+![image](https://user-images.githubusercontent.com/114746785/214987433-1ecd4888-d55f-48d6-95c2-7e1c64ca490e.png)
 
+### Number of Lives and Timer
+![image](https://user-images.githubusercontent.com/114746785/214987503-20f484de-32d0-4e3c-a211-996074c4115c.png)
+
+### Wining the Ggme
+![image](https://user-images.githubusercontent.com/114746785/214987634-de35fddf-8aba-4969-bc18-3070b6f4c021.png)
+
+### Losing the game
+![image](https://user-images.githubusercontent.com/114746785/214987662-2bd04d06-21f5-4214-94bb-c61e2c6909b4.png)
+
+### Return Button
+![image](https://user-images.githubusercontent.com/114746785/214987722-e966f027-d637-4a72-b4ba-00c915e56a57.png)
 
