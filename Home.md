@@ -62,7 +62,7 @@ Here are screenshots from testing the game:
 ### Number of Lives and Timer
 ![image](https://user-images.githubusercontent.com/114746785/214987503-20f484de-32d0-4e3c-a211-996074c4115c.png)
 
-### Wining the Ggme
+### Wining the Game
 ![image](https://user-images.githubusercontent.com/114746785/214987634-de35fddf-8aba-4969-bc18-3070b6f4c021.png)
 
 ### Losing the game
