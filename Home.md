@@ -27,8 +27,10 @@ Here are the digital hand-drawn graphics used in the game:
 ### Top Launcher
 ![image](https://user-images.githubusercontent.com/114746785/214984586-1746cd8b-af23-4ad4-8cd0-98cc3636dee4.png)
 
-### Left and Right Launcher
+### Left Launcher
 ![image](https://user-images.githubusercontent.com/114746785/214984666-dde38eec-d3af-4879-986a-ed0628eec451.png)
+
+### Right Launcher
 ![image](https://user-images.githubusercontent.com/114746785/214984677-37ebdebc-2781-4760-99f1-85d2e6b25e65.png)
 
 ### Background
