@@ -12,8 +12,8 @@ In this 2D game, the player's objective is to avoid being hit my projectiles unt
 * There is a 30 second countdown timer.
 
 ## Win and Lose
-> Win
-To win the game
+* The player can win the game by blocking the projectiles and having at least 1 life left before the timer runs out.
+* The player can lose the game if they are hit by the projectiles and have no lives left. 
 
 ## Proposed Development
 * IDE: Visual Studio Code
