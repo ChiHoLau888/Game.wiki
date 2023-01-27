@@ -33,6 +33,15 @@ Here are the digital hand-drawn graphics used in the game:
 ### Right Launcher
 ![image](https://user-images.githubusercontent.com/114746785/214984677-37ebdebc-2781-4760-99f1-85d2e6b25e65.png)
 
+### Top Projectile
+![image](https://user-images.githubusercontent.com/114746785/214985030-7430a61a-7f6f-46d3-ab19-9b37391730e2.png)
+
+### Left Projectile
+![image](https://user-images.githubusercontent.com/114746785/214985071-4fbdec85-e95f-44e6-b949-b65c64b3e863.png)
+
+### Right Projectile
+![image](https://user-images.githubusercontent.com/114746785/214985144-dc139c2b-2ba3-4cc1-adfb-39335d197f0a.png)
+
 ### Background
 ![image](https://user-images.githubusercontent.com/114746785/214984412-a4eee7cf-ad30-457c-a2a8-3540923b0ad8.png)
 
