@@ -21,11 +21,18 @@ In this 2D game, the player's objective is to avoid being hit my projectiles sen
 ## Game Assets
 Here are the digital hand-drawn graphics used in the game:
 
-### Background
-![image](https://user-images.githubusercontent.com/114746785/214984412-a4eee7cf-ad30-457c-a2a8-3540923b0ad8.png)
-
 ### Player
 ![image](https://user-images.githubusercontent.com/114746785/214984435-6381f83b-c76c-434e-903a-c67e0f6ec35a.png)
+
+### Top Launcher
+![image](https://user-images.githubusercontent.com/114746785/214984586-1746cd8b-af23-4ad4-8cd0-98cc3636dee4.png)
+
+### Left and Right Launcher
+![image](https://user-images.githubusercontent.com/114746785/214984666-dde38eec-d3af-4879-986a-ed0628eec451.png)
+![image](https://user-images.githubusercontent.com/114746785/214984677-37ebdebc-2781-4760-99f1-85d2e6b25e65.png)
+
+### Background
+![image](https://user-images.githubusercontent.com/114746785/214984412-a4eee7cf-ad30-457c-a2a8-3540923b0ad8.png)
 
 
 
