@@ -5,6 +5,11 @@
 ## Desciption
 In this 2D game, the player's objective is to avoid being hit my projectiles until the time runs out. Projectiles will be sent towards the player from different directions which they will need to block. This will involve pressing the correct direction keys to block in whichever direction the projectile is coming from.
 
+## Proposed Development
+* IDE: Visual Studio Code
+* Programming Language: Java
+* Game Engine: JavaFX
+
 ## Main Features
 * Projectiles will be launched towards the player from the left, right and above.
 * The player will need to block the projectile before it hits them or they will lose a life.
@@ -14,11 +19,6 @@ In this 2D game, the player's objective is to avoid being hit my projectiles unt
 ## Win and Lose
 * The player can **WIN** the game by blocking the projectiles and having at least 1 life left before the timer runs out.
 * The player can **LOSE** the game if they are hit by the projectiles and have no lives left. 
-
-## Proposed Development
-* IDE: Visual Studio Code
-* Programming Language: Java
-* Game Engine: JavaFX
 
 ## Concept
 Here is a concept sketch of the game as well as the game graphics concept:
@@ -71,3 +71,11 @@ Here are screenshots from testing the game:
 ### Return Button
 ![image](https://user-images.githubusercontent.com/114746785/214987722-e966f027-d637-4a72-b4ba-00c915e56a57.png)
 
+## Classes
+Here are some of the classes in the game and what their purpose is:
+
+Main Menu – Creates a menu that allows you to open the game or close the game.​
+Player – Contains the information of the player (lives, hitbox) and determines if the player is blocking and their direction​.
+Game – Creates the stage where the game will be played and all major functions for gameplay (collision checking, projectile creation, etc.)​
+Projectile – Contains information on the projectile (speed, hitbox, direction)​.
+End Screen – Creates a menu at the end of the screen that can send you back to the main menu and tells you if you won or lost.​
