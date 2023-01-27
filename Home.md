@@ -17,3 +17,9 @@ In this 2D game, the player's objective is to avoid being hit my projectiles sen
 * IDE: Visual Studio Code
 * Programming Language: Java
 * Game Engine: JavaFX
+
+## Game Assets
+Here are the digital hand-drawn graphics used in the game:
+
+### Background
+![image](https://user-images.githubusercontent.com/114746785/214983042-8f981fb2-a9b1-4283-a830-5a78a8e721b3.png)
