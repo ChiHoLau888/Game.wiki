@@ -25,7 +25,7 @@ Here are the digital hand-drawn graphics used in the game:
 ![image](https://user-images.githubusercontent.com/114746785/214983042-8f981fb2-a9b1-4283-a830-5a78a8e721b3.png)
 
 ### Player
-!(https://github.com/ChiHoLau888/Game/blob/main/Images/Player.png)
+![image](https://github.com/ChiHoLau888/Game/blob/main/Images/Player.png)
 
 
 
